@@ -1,4 +1,4 @@
-#include "VectorUtils.h"
+#include "ContainerUtils.h"
 
 int main()
 {
@@ -9,11 +9,20 @@ int main()
 
     cout << "Enter elements:" << endl;
 
-    vector<int> numbers = readVector<int>(n);
+    vector<int> vec = readContainer<vector<int>>(n);
 
     cout << "Vector:" << endl;
+    printContainer(vec);
 
-    printVector(numbers);
+    list<int> lst = readContainer<list<int>>(n);
+
+    cout << "List:" << endl;
+    printContainer(lst);
+
+    deque<int> deq = readContainer<deque<int>>(n);
+
+    cout << "Deque:" << endl;
+    printContainer(deq);
 
     return 0;
 }

@@ -1,35 +1,19 @@
-#include "DynamicArray.h"
-#include "List.h"
-#include "PairTree.h"
+#include "VectorUtils.h"
 
 int main()
 {
-    // DynamicArray
-    DynamicArray<int> arr(3);
+    int n;
 
-    arr.set(0, 10);
-    arr.set(1, 20);
-    arr.set(2, 30);
+    cout << "Enter size: ";
+    cin >> n;
 
-    arr.print();
+    cout << "Enter elements:" << endl;
 
-    // List
-    List<double> list;
+    vector<int> numbers = readVector<int>(n);
 
-    list.push_back(1.1);
-    list.push_back(2.2);
-    list.push_back(3.3);
+    cout << "Vector:" << endl;
 
-    list.print();
-
-    // PairTree
-    PairTree<int, char> tree;
-
-    tree.insert(2, 'B');
-    tree.insert(1, 'A');
-    tree.insert(3, 'C');
-
-    tree.print();
+    printVector(numbers);
 
     return 0;
 }

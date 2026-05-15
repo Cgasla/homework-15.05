@@ -1,12 +1,21 @@
 #ifndef SEQUENCE_H
 #define SEQUENCE_H
 
-#include <vector>
+#include <deque>
+#include "Point.h"
 
 class Sequence
 {
+private:
+    std::deque<Point> data;
+
 public:
-    static void insert42AfterX(std::vector<int>& vec, int x);
+    Sequence();
+
+    void print() const;
+    bool empty() const;
+
+    void processPoint(const Point& p);
 };
 
 #endif

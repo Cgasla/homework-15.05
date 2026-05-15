@@ -1,30 +1,29 @@
 #include <iostream>
-#include <vector>
 #include "Sequence.h"
 
 using namespace std;
 
 int main()
 {
-    int n;
-    cout << "Enter size: ";
-    cin >> n;
+    Sequence seq;
 
-    vector<int> vec(n);
+    while (true)
+    {
+        seq.print();
 
-    cout << "Enter elements:\n";
-    for (int i = 0; i < n; i++)
-        cin >> vec[i];
+        if (seq.empty())
+        {
+            cout << "Sequence is empty. Exit.\n";
+            break;
+        }
 
-    int x;
-    cout << "Enter x: ";
-    cin >> x;
+        int x, y;
+        cout << "Enter point (x y): ";
+        cin >> x >> y;
 
-    Sequence::insert42AfterX(vec, x);
-
-    cout << "Result:\n";
-    for (int v : vec)
-        cout << v << " ";
+        Point p(x, y);
+        seq.processPoint(p);
+    }
 
     return 0;
 }

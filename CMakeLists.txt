@@ -7,4 +7,6 @@ add_executable(untitled14
         main.cpp
         Sequence.cpp
         Sequence.h
+        Point.cpp
+        Point.h
 )

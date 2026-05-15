@@ -1,25 +1,15 @@
-#include <iostream>
-#include "MathUtils.h"
+#include "Triple.h"
 
-using namespace std;
+int main()
+{
+    Triple<int> numbers(1, 2, 3);
+    numbers.print();
 
-int main() {
-    MathUtils<int> math;
+    Triple<double> values(1.5, 2.7, 3.9);
+    values.print();
 
-    int x = 15;
-    int y = 5;
-
-    cout << "Difference (15 and 5): " << math.getDiff(x, y) << endl;
-
-    cout << "Minimum (15 and 5): " << math.getMin(x, y) << endl;
-
-    cout << "Sum (1, 2, 3, 4): " << math.getSum(1, 2, 3, 4) << endl;
-
-    int arr[6] = {10, 20, 30, 40, 50, 60};
-    int size = 6;
-
-    cout << "Array elements: ";
-    math.printArr(arr, size);
+    Triple<char> letters('A', 'B', 'C');
+    letters.print();
 
     return 0;
 }

@@ -16,15 +16,15 @@ int main()
     for (int i = 0; i < n; i++)
         cin >> vec[i];
 
-    int k;
-    cout << "Enter k: ";
-    cin >> k;
+    int x;
+    cout << "Enter x: ";
+    cin >> x;
 
-    Sequence::removeEachKth(vec, k);
+    Sequence::insert42AfterX(vec, x);
 
     cout << "Result:\n";
-    for (int x : vec)
-        cout << x << " ";
+    for (int v : vec)
+        cout << v << " ";
 
     return 0;
 }

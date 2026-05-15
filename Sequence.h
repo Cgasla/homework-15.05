@@ -6,7 +6,7 @@
 class Sequence
 {
 public:
-    static void removeEachKth(std::vector<int>& vec, int k);
+    static void insert42AfterX(std::vector<int>& vec, int x);
 };
 
 #endif

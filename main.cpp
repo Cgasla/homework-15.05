@@ -1,24 +1,30 @@
-#include "SequenceUtils.h"
+#include <iostream>
+#include <vector>
+#include "Sequence.h"
+
+using namespace std;
 
 int main()
 {
     int n;
-
     cout << "Enter size: ";
     cin >> n;
 
-    cout << "Enter elements:" << endl;
+    vector<int> vec(n);
 
-    vector<int> numbers = readSequence<int>(n);
+    cout << "Enter elements:\n";
+    for (int i = 0; i < n; i++)
+        cin >> vec[i];
 
-    cout << "Sequence:" << endl;
+    int k;
+    cout << "Enter k: ";
+    cin >> k;
 
-    printSequence(numbers);
+    Sequence::removeEachKth(vec, k);
 
-    int result = sumEvenIndexes(numbers);
-
-    cout << "Sum of indexes of even elements: "
-         << result << endl;
+    cout << "Result:\n";
+    for (int x : vec)
+        cout << x << " ";
 
     return 0;
 }

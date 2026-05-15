@@ -5,5 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(untitled14
         main.cpp
-        SequenceUtils.h
+        Sequence.cpp
+        Sequence.h
 )

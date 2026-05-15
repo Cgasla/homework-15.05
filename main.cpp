@@ -1,4 +1,4 @@
-#include "ContainerUtils.h"
+#include "SequenceUtils.h"
 
 int main()
 {
@@ -9,20 +9,16 @@ int main()
 
     cout << "Enter elements:" << endl;
 
-    vector<int> vec = readContainer<vector<int>>(n);
+    vector<int> numbers = readSequence<int>(n);
 
-    cout << "Vector:" << endl;
-    printContainer(vec);
+    cout << "Sequence:" << endl;
 
-    list<int> lst = readContainer<list<int>>(n);
+    printSequence(numbers);
 
-    cout << "List:" << endl;
-    printContainer(lst);
+    int result = sumEvenIndexes(numbers);
 
-    deque<int> deq = readContainer<deque<int>>(n);
-
-    cout << "Deque:" << endl;
-    printContainer(deq);
+    cout << "Sum of indexes of even elements: "
+         << result << endl;
 
     return 0;
 }
